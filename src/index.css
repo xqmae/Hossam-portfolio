@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-dark text-white font-sans;
+  }
+}
+
+@layer components {
+  .page-transition {
+    @apply animate-fade-in;
+  }
+
+  .nav-link {
+    @apply relative text-gray-300 hover:text-neon transition-colors duration-300;
+  }
+
+  .nav-link.active {
+    @apply text-neon;
+  }
+
+  .nav-link.active::after {
+    @apply absolute bottom-0 left-0 w-full h-0.5 bg-neon;
+    content: '';
+  }
+
+  .btn-primary {
+    @apply px-6 py-2.5 bg-neon text-black font-semibold rounded-full hover:bg-neon-dark transition-colors duration-300;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2.5 border-2 border-neon text-neon font-semibold rounded-full hover:bg-neon hover:text-black transition-all duration-300;
+  }
+
+  .text-gradient {
+    @apply text-neon;
+  }
+}
