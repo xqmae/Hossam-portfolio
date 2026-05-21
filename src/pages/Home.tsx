@@ -29,10 +29,15 @@ export default function Home({ onNavigate }: HomeProps) {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
-              <button className="btn-primary flex items-center gap-2 w-full sm:w-auto justify-center">
+              {/* هنا تم تعديل زرار التحميل ليعمل بشكل صحيح مع ملف الـ PDF */}
+              <a 
+                href="/Hossam_Elessawi_CV1.pdf" 
+                download="Hossam_Elessawi_CV1.pdf" 
+                className="btn-primary flex items-center gap-2 w-full sm:w-auto justify-center no-underline"
+              >
                 <Download size={18} />
                 DOWNLOAD CV
-              </button>
+              </a>
 
               <div className="flex gap-3 sm:gap-4">
                 {[
