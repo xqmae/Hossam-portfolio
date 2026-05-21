@@ -12,39 +12,16 @@ export default function Work({ onNavigate }: WorkProps) {
     {
       id: 1,
       title: "Papilio Studios",
-      image: "/Screenshot_2026-05-17_133137.png",
+      image: "/Screenshot 2026-05-17133137.png",
       link: "https://papiliostudios-ws61.vercel.app/"
     },
     {
       id: 2,
       title: "Physics Platform",
-      image: "/image.png",
+      image: "/Screenshot 2026-05-21014035.png",
       link: "https://physics-platform-84ui9ft17-123455s-projects.vercel.app/"
     },
-    {
-      id: 3,
-      title: "Project 3",
-      image: "/Screenshot_2026-05-17_133137.png",
-      link: "https://papiliostudios-ws61.vercel.app/"
-    },
-    {
-      id: 4,
-      title: "Project 4",
-      image: "/Screenshot_2026-05-17_133137.png",
-      link: "https://papiliostudios-ws61.vercel.app/"
-    },
-    {
-      id: 5,
-      title: "Project 5",
-      image: "/Screenshot_2026-05-17_133137.png",
-      link: "https://papiliostudios-ws61.vercel.app/"
-    },
-    {
-      id: 6,
-      title: "Project 6",
-      image: "/Screenshot_2026-05-17_133137.png",
-      link: "https://papiliostudios-ws61.vercel.app/"
-    }
+   
   ];
 
   const nextProject = () => {
