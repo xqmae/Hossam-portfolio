@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Navigation from './components/Navigation';
 import Home from './pages/Home';
 import Services from './pages/Services';
@@ -37,6 +38,7 @@ function App() {
       <PageTransition isExiting={isTransitioning}>
         {pages[currentPage]}
       </PageTransition>
+      <Analytics />
     </div>
   );
 }
